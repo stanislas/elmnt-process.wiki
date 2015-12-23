@@ -1,0 +1,1 @@
+Elmnt Process is a library to write pipeline of process that are executed as SQL on a database.
